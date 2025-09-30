@@ -1,0 +1,144 @@
+/* Container for Swiper */
+.slider-container {
+  width: 75%;               /* 75% of screen */
+  height: 80vh;             /* almost full height */
+  margin: 40px auto;        /* center horizontally */
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;      
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+/* Each slide */
+.slide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Slide images */
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+/* Overlay text */
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 30px 50px;
+  border-radius: 15px;
+  max-width: 90%; /* prevent overflow on small screens */
+}
+
+/* Heading */
+.overlay h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+/* Paragraph */
+.overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.overlay button {
+  padding: 12px 28px;
+  background: #0f0f0f;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.overlay button:hover {
+  background: #e65c4f;
+  transform: scale(1.05);
+}
+
+/* Responsive for tablets and small screens */
+@media (max-width: 1024px) {
+  .slider-container {
+    width: 85%;
+    height: 70vh;
+  }
+
+  .overlay h1 {
+    font-size: 2rem;
+  }
+
+  .overlay p {
+    font-size: 1.1rem;
+  }
+
+  .overlay button {
+    padding: 10px 24px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .slider-container {
+    width: 95%;
+    height: 60vh;
+  }
+
+  .overlay {
+    padding: 20px 30px;
+  }
+
+  .overlay h1 {
+    font-size: 1.5rem;
+  }
+
+  .overlay p {
+    font-size: 0.95rem;
+  }
+
+  .overlay button {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .slider-container {
+    height: 50vh;
+  }
+
+  .overlay {
+    padding: 15px 20px;
+  }
+
+  .overlay h1 {
+    font-size: 1.2rem;
+  }
+
+  .overlay p {
+    font-size: 0.85rem;
+  }
+
+  .overlay button {
+    padding: 6px 16px;
+    font-size: 0.8rem;
+  }
+}

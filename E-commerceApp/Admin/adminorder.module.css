@@ -1,0 +1,227 @@
+/* Container inside Admin Layout */
+.container {
+  margin-top: 40px; /* space for top navbar */
+  margin-left: 220px; /* space for sidebar */
+  padding: 25px 30px;
+  min-height: calc(100vh - 70px);
+  background-color: #f8f9fb;
+  transition: margin-left 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Heading */
+.heading {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #1f2a38;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* Table Card */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+/* Table Styles */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* prevents overflow */
+}
+
+.table th, .table td {
+  padding: 12px 10px;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+.table th {
+  background: linear-gradient(to bottom, #1c1c1e, #5d5d5f);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f7ff;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.03);
+  transition: all 0.2s;
+}
+
+/* Product Image */
+.img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Status Badges */
+.status {
+  display: inline-block;
+  min-width: 80px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: rgb(9, 9, 9);
+  text-align: center;
+}
+
+.status.pending {
+  background-color: #f6c23e;
+}
+
+.status.delivered {
+  background-color: #1cc88a;
+}
+
+/* Action Buttons */
+.actionBtn {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin: 2px;
+  transition: all 0.2s;
+}
+
+.actionBtn.pending {
+  background-color: #ffc107;
+  color: white;
+}
+
+.actionBtn.deliver {
+  background-color: #06f0a9;
+  color: white;
+}
+
+.actionBtn:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ---------------------- */
+/* Responsive Adjustments */
+/* ---------------------- */
+@media (max-width: 1200px) {
+  .container {
+    margin-left: 180px;
+    padding: 20px;
+  }
+
+  .heading {
+    font-size: 24px;
+  }
+
+  .table th, .table td {
+    padding: 12px 8px;
+    font-size: 0.9rem;
+  }
+
+  .img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    margin-left: 220px;
+    padding: 18px;
+  }
+
+  .table th, .table td {
+    font-size: 0.85rem;
+    padding: 10px 6px;
+  }
+
+  .status {
+    min-width: 70px;
+    padding: 5px 10px;
+    font-size: 0.75rem;
+  }
+
+  .actionBtn {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin-left: 0;
+    margin-top: 120px;
+    padding: 15px;
+  }
+
+  .heading {
+    font-size: 22px;
+  }
+
+  .table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .table th, .table td {
+    padding: 8px 6px;
+    font-size: 0.8rem;
+  }
+
+  .img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .status {
+    min-width: 60px;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+
+  /* Stack action buttons vertically on mobile */
+  .actionBtn {
+    display: block;
+    margin: 4px auto;
+    width: 90%;
+    font-size: 0.75rem;
+    padding: 5px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .table th, .table td {
+    font-size: 0.7rem;
+    padding: 6px 4px;
+  }
+
+  .status {
+    min-width: 50px;
+    font-size: 0.65rem;
+  }
+
+  .actionBtn {
+    font-size: 0.7rem;
+  }
+}

@@ -1,0 +1,146 @@
+.wrapper {
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 60px; /* height of top navbar */
+  left: 0;
+  width: 220px;
+  height: calc(100vh - 60px);
+  background: #111827;
+  color: white;
+  padding: 20px 10px;
+  transition: transform 0.3s ease;
+  z-index: 999;
+}
+
+.sidebarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  color: #fff;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.menuItem {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.menuItem:hover {
+  background: #374151;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logout {
+  margin-top: 200px;
+  padding: 10px;
+}
+
+.logout button {
+  width: 100%;
+  padding: 8px;
+  background: #ef4444;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout button:hover {
+  background: #dc2626;
+}
+
+/* Top Navbar */
+.topNavbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 98.5%;
+  height: 60px;
+  background: #1f2937;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  z-index: 1000;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.topRight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.hamburger {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  display: none;
+}
+.closeBtn{
+    background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  display: none;
+}
+.closeBtn:hover{
+  background-color: #838587;
+  padding: 0%;
+}
+.hamburger:hover{
+  background-color: #838587;
+}
+
+/* Sidebar hidden for small screens */
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .hamburger {
+    display: block;
+  }
+  .closeBtn{
+    display: block;
+  }
+}
